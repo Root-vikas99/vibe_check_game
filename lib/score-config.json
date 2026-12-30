@@ -1,0 +1,5 @@
+{
+  "weights": { "sleep": 25, "screen": 20, "appBalance": 15, "activity": 20, "mood": 20 },
+  "bands": { "high": 80, "balanced": 60, "mixed": 40 },
+  "limitedDataMinOptional": 2
+}

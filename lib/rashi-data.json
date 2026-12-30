@@ -1,0 +1,506 @@
+{
+  "mesha": {
+    "name": "Mesha",
+    "nameEn": "Aries",
+    "sunDates": [
+      "04-14",
+      "05-14"
+    ],
+    "general": "Seedha action wali energy.",
+    "male": {
+      "traits": [
+        "Jaldi decision lene ka style, sochne se zyada karna pasand",
+        "Competition mein maza aata hai, haar chubhti hai",
+        "Energy high, patience thoda kam"
+      ],
+      "predictions": [
+        "Naya kaam shuru karne ka mauka ban sakta hai",
+        "Dosto ke beech lead karne ka moment aa sakta hai"
+      ],
+      "watchouts": [
+        "Jaldbaazi mein detail chhoot sakti hai",
+        "Behas ko jeet-haar mat banao"
+      ],
+      "funLine": "Pehle start, plan raaste mein."
+    },
+    "female": {
+      "traits": [
+        "Apni baat seedhe bolna pasand",
+        "Challenge mile to focus badh jata hai",
+        "Jo thaan liya, uspe tez chalti ho"
+      ],
+      "predictions": [
+        "Koi pending kaam raftaar pakad sakta hai",
+        "Aapki pehal notice ho sakti hai"
+      ],
+      "watchouts": [
+        "Sab kuch akele uthane se thakaan ho sakti hai",
+        "Gusse mein turant reply thoda rok lo"
+      ],
+      "funLine": "Aapki vibe: 'main kar lungi' — aur usually kar leti ho."
+    },
+    "about": "Mesha wale aksar pehle kadam uthate hain aur baad mein plan banate hain. Naya challenge inko josh deta hai, aur ek hi routine jaldi bore kar deta hai. Kaam ya padhai mein jahan competition ho, wahan inka best nikal sakta hai. Dosti mein seedhe aur khule hote hain. Stress mein jaldi chidh sakte hain, par gussa zyada der tikta nahi. Seekhne wali baat: thoda rukna bhi ek taakat hai."
+  },
+  "vrishabha": {
+    "name": "Vrishabha",
+    "nameEn": "Taurus",
+    "sunDates": [
+      "05-15",
+      "06-14"
+    ],
+    "general": "Sukoon aur steadiness wali vibe.",
+    "male": {
+      "traits": [
+        "Dheere par pakka kaam karte ho",
+        "Achha khana aur comfort dil ke kareeb",
+        "Bharosa nibhana aapki pehchaan"
+      ],
+      "predictions": [
+        "Mehnat ka chhota fal dikh sakta hai",
+        "Paison ka plan clear ho sakta hai"
+      ],
+      "watchouts": [
+        "Zid mein achha idea miss ho sakta hai",
+        "Comfort zone zyada lamba na ho"
+      ],
+      "funLine": "Snack ready ho to mood ready."
+    },
+    "female": {
+      "traits": [
+        "Calm rehkar cheezein sambhalti ho",
+        "Quality pasand, jugaad kam",
+        "Apno ke liye hamesha available"
+      ],
+      "predictions": [
+        "Koi shauk naya rang le sakta hai",
+        "Saving ka idea kaam aa sakta hai"
+      ],
+      "watchouts": [
+        "Change ko turant mana mat karo",
+        "Har kisi ki zimmedari mat lo"
+      ],
+      "funLine": "Soft dil, strong boundaries — bas yaad rakhna."
+    },
+    "about": "Vrishabha walon ko sthirta aur sukoon pasand hota hai. Ye dheere chalte hain, par jo shuru kiya use nibhane ki koshish karte hain. Kaam mein bharosemand maane ja sakte hain. Dost kam par purane aur pakke rakhte hain. Achha khana, sangeet aur aaram inko recharge karta hai. Stress mein change se bachna chahte hain. Seekhne wali baat: har naya raasta risk nahi hota."
+  },
+  "mithuna": {
+    "name": "Mithuna",
+    "nameEn": "Gemini",
+    "sunDates": [
+      "06-15",
+      "07-15"
+    ],
+    "general": "Baatein aur ideas ka dabba.",
+    "male": {
+      "traits": [
+        "Har topic pe kuch na kuch pata",
+        "Jaldi seekhte ho, jaldi bore bhi",
+        "Logon se connect karna aasaan"
+      ],
+      "predictions": [
+        "Ek nayi skill pakad mein aa sakti hai",
+        "Kisi baat-cheet se idea mil sakta hai"
+      ],
+      "watchouts": [
+        "Bahut saare tabs, kaam adhoora",
+        "Promise karne se pehle time dekh lo"
+      ],
+      "funLine": "Plan A se Plan J tak sab ready."
+    },
+    "female": {
+      "traits": [
+        "Curious mind, sawaal khatam nahi hote",
+        "Mazedaar tareeke se samjhati ho",
+        "Ek saath kai cheezein sambhal leti ho"
+      ],
+      "predictions": [
+        "Naya dost ya group jud sakta hai",
+        "Likhne ya bolne ka mauka mil sakta hai"
+      ],
+      "watchouts": [
+        "Overthinking se decision atak sakta hai",
+        "Baat poori sunke jawab do"
+      ],
+      "funLine": "Group chat ki asli jaan."
+    },
+    "about": "Mithuna wale jigyasu aur baatooni mizaaj ke maane jaate hain. Naya topic milte hi ye usme kood padte hain aur dusron ko samjha bhi dete hain. Likhne, bolne ya networking wale kaam inko suit kar sakte hain. Dost har tarah ke hote hain. Stress mein dimaag ek saath dus taraf bhaagta hai. Seekhne wali baat: ek kaam khatam karke agla pakdo."
+  },
+  "karka": {
+    "name": "Karka",
+    "nameEn": "Cancer",
+    "sunDates": [
+      "07-16",
+      "08-16"
+    ],
+    "general": "Dil se sochne wali vibe.",
+    "male": {
+      "traits": [
+        "Apno ki fikar sabse pehle",
+        "Yaadein sambhal ke rakhte ho",
+        "Mood samajhne mein tez"
+      ],
+      "predictions": [
+        "Ghar se judi achhi khabar mil sakti hai",
+        "Purana dost yaad kar sakta hai"
+      ],
+      "watchouts": [
+        "Har baat dil pe mat lo",
+        "Chup rehne ke bajaye bata do"
+      ],
+      "funLine": "Bahar se cool, andar se full emotion."
+    },
+    "female": {
+      "traits": [
+        "Care karna natural aata hai",
+        "Intuition aksar kaam karta hai",
+        "Cozy jagah aur apne log pasand"
+      ],
+      "predictions": [
+        "Kisi ko aapki support yaad reh sakti hai",
+        "Creative kaam mein mann lag sakta hai"
+      ],
+      "watchouts": [
+        "Doosron ke mood ko apna mat banao",
+        "Apne liye bhi time rakho"
+      ],
+      "funLine": "Sabki fikar, apni chai thandi."
+    },
+    "about": "Karka wale bhavnaon se gehrai se jude maane jaate hain. Apne logon ka khayal rakhna inke liye swabhavik hai, aur purani yaadein dil ke kareeb rehti hain. Jis kaam mein apnapan ho, wahan mann lagta hai. Dosti mein vafadar aur sunne wale hote hain. Stress mein chup ho kar apne andar chale jaate hain. Seekhne wali baat: apni zaroorat bhi bol kar batao."
+  },
+  "simha": {
+    "name": "Simha",
+    "nameEn": "Leo",
+    "sunDates": [
+      "08-17",
+      "09-16"
+    ],
+    "general": "Confidence aur warmth.",
+    "male": {
+      "traits": [
+        "Lead karna achha lagta hai",
+        "Dil bada, share karne mein aage",
+        "Tareef se energy double"
+      ],
+      "predictions": [
+        "Stage ya spotlight ka mauka aa sakta hai",
+        "Team aap pe bharosa dikha sakti hai"
+      ],
+      "watchouts": [
+        "Ego beech mein aa sakta hai",
+        "Sunna bhi leadership hai"
+      ],
+      "funLine": "Entry ho to background music bajna chahiye."
+    },
+    "female": {
+      "traits": [
+        "Presence door se dikhti hai",
+        "Apno ke liye khul ke khadi hoti ho",
+        "Creative flair strong"
+      ],
+      "predictions": [
+        "Aapke idea ko tareef mil sakti hai",
+        "Naya role mil sakta hai"
+      ],
+      "watchouts": [
+        "Har jagah perfect dikhna zaroori nahi",
+        "Feedback ko attack mat samjho"
+      ],
+      "funLine": "Queen energy, bas alarm se dushmani."
+    },
+    "about": "Simha walon mein atmavishwas aur garmahat jhalakti hai. Zimmedari aur pehchaan milne par ye khil uthte hain. Team ko saath lekar chalna aur kisi ka hausla badhana inko aata hai. Dosto par khul kar kharch aur samay dete hain. Nazarandaaz hone par mann dukh sakta hai. Seekhne wali baat: tareef na mile tab bhi aapka kaam keemti hai."
+  },
+  "kanya": {
+    "name": "Kanya",
+    "nameEn": "Virgo",
+    "sunDates": [
+      "09-17",
+      "10-16"
+    ],
+    "general": "Detail wali nazar.",
+    "male": {
+      "traits": [
+        "Galti jaldi pakad lete ho",
+        "Planning se chain milta hai",
+        "Practical salah dete ho"
+      ],
+      "predictions": [
+        "Atka kaam suljh sakta hai",
+        "Routine set karne ka achha time ho sakta hai"
+      ],
+      "watchouts": [
+        "Perfect ke chakkar mein late ho sakta hai",
+        "Khud pe zyada sakht mat bano"
+      ],
+      "funLine": "To-do list ki bhi to-do list."
+    },
+    "female": {
+      "traits": [
+        "Organised aur observant",
+        "Chhoti cheezon mein pyaar dikhati ho",
+        "Kaam saaf-suthra pasand"
+      ],
+      "predictions": [
+        "Aapki mehnat notice ho sakti hai",
+        "Koi system banane ka idea aa sakta hai"
+      ],
+      "watchouts": [
+        "Sab control karna mushkil hai",
+        "Choti baat ko bada na hone do"
+      ],
+      "funLine": "Highlighter aapka superpower."
+    },
+    "about": "Kanya wale baareeki se dekhne wale aur practical maane jaate hain. Bikhri cheez ko system mein laana inko sukoon deta hai. Analysis, editing ya planning wale kaam inko pasand aa sakte hain. Dosti mein kaam ki salah aur chupchaap madad dete hain. Stress mein chhoti baat ko baar baar sochte hain. Seekhne wali baat: achha bhi kaafi hota hai, har cheez perfect nahi chahiye."
+  },
+  "tula": {
+    "name": "Tula",
+    "nameEn": "Libra",
+    "sunDates": [
+      "10-17",
+      "11-15"
+    ],
+    "general": "Balance aur charm.",
+    "male": {
+      "traits": [
+        "Dono side sunke raay dete ho",
+        "Acchi company pasand",
+        "Style sense theek-thaak sharp"
+      ],
+      "predictions": [
+        "Koi partnership faydemand ho sakti hai",
+        "Jhagda suljhane ka mauka aa sakta hai"
+      ],
+      "watchouts": [
+        "Decision taalte reh sakte ho",
+        "Sabko khush karna zaroori nahi"
+      ],
+      "funLine": "Menu dekhne mein aadha ghanta."
+    },
+    "female": {
+      "traits": [
+        "Mahaul halka kar deti ho",
+        "Fairness aapke liye important",
+        "Sundar cheezein turant pakadti ho"
+      ],
+      "predictions": [
+        "Naya collaboration ban sakta hai",
+        "Social plan mazedaar ho sakta hai"
+      ],
+      "watchouts": [
+        "Apni raay dabaana band karo",
+        "'Na' bolna bhi theek hai"
+      ],
+      "funLine": "Peace chahiye, par pehle aesthetic."
+    },
+    "about": "Tula wale santulan aur achhe rishton ko ahmiyat dete hain. Kisi bhi behas mein dono pehlu dekhna inki aadat hoti hai. Design, baatcheet aur team wale kaam mein mann lag sakta hai. Mil jul kar rehna pasand hai, isliye takraav se bachte hain. Stress mein faisla taalte hain. Seekhne wali baat: apni pasand saaf kehna bhi fairness hai."
+  },
+  "vrishchika": {
+    "name": "Vrishchika",
+    "nameEn": "Scorpio",
+    "sunDates": [
+      "11-16",
+      "12-15"
+    ],
+    "general": "Gehri aur focused vibe.",
+    "male": {
+      "traits": [
+        "Jo pakda, gehrai tak jaate ho",
+        "Raaz sambhalna aata hai",
+        "Loyalty strong"
+      ],
+      "predictions": [
+        "Kisi research ya project mein breakthrough ho sakta hai",
+        "Chhupa hua mauka dikh sakta hai"
+      ],
+      "watchouts": [
+        "Shak zyada ho to seedha pooch lo",
+        "Purani baat pakad ke mat baitho"
+      ],
+      "funLine": "Kam bolte, sab notice karte."
+    },
+    "female": {
+      "traits": [
+        "Intense focus, strong willpower",
+        "Logon ko jaldi padh leti ho",
+        "Jo pasand, poore dil se"
+      ],
+      "predictions": [
+        "Naya shuruaat jaisa feel aa sakta hai",
+        "Aapki pakki raay kaam aa sakti hai"
+      ],
+      "watchouts": [
+        "Sab kuch andar rakhna bhaari ho sakta hai",
+        "Trust thoda-thoda, par do"
+      ],
+      "funLine": "Mysterious by default."
+    },
+    "about": "Vrishchika wale gehre, focused aur iraade ke pakke maane jaate hain. Upar upar ki baaton se zyada asli wajah jaanna chahte hain. Research ya problem solving jaise kaam inko kheench sakte hain. Dost chunte dheere hain, par nibhate poore dil se hain. Stress mein sab andar rakh lete hain. Seekhne wali baat: bharosemand insaan se baat baantna theek hai."
+  },
+  "dhanu": {
+    "name": "Dhanu",
+    "nameEn": "Sagittarius",
+    "sunDates": [
+      "12-16",
+      "01-13"
+    ],
+    "general": "Khuli soch, ghoomne wali vibe.",
+    "male": {
+      "traits": [
+        "Naye jagah aur ideas pasand",
+        "Optimism contagious hai",
+        "Seedhi baat karte ho"
+      ],
+      "predictions": [
+        "Safar ya course ka plan ban sakta hai",
+        "Koi mentor jaisa insaan mil sakta hai"
+      ],
+      "watchouts": [
+        "Bolne se pehle filter lagao",
+        "Zyada commitments mat lo"
+      ],
+      "funLine": "Bag packed, budget baad mein."
+    },
+    "female": {
+      "traits": [
+        "Freedom aur learning pasand",
+        "Hasi se mahaul badal deti ho",
+        "Bade sapne dekhti ho"
+      ],
+      "predictions": [
+        "Naya experience mil sakta hai",
+        "Padhai mein interest jag sakta hai"
+      ],
+      "watchouts": [
+        "Routine se bhaagna mehenga pad sakta hai",
+        "Promise likh ke rakho"
+      ],
+      "funLine": "'Chalo chalte hain' aapka tagline."
+    },
+    "about": "Dhanu wale khule vichaar aur aashawadi mizaaj ke maane jaate hain. Naye sheher, nayi soch aur bade sawaal inko utsahit karte hain. Padhane, ghoomne ya seekhne wale kaam pasand aa sakte hain. Dosti mein hasmukh aur saaf bolne wale hote hain. Bandhan zyada ho to bechain ho jaate hain. Seekhne wali baat: bade sapne ko chhote steps chahiye."
+  },
+  "makara": {
+    "name": "Makara",
+    "nameEn": "Capricorn",
+    "sunDates": [
+      "01-14",
+      "02-12"
+    ],
+    "general": "Mehnat aur long game.",
+    "male": {
+      "traits": [
+        "Zimmedari lene se nahi darte",
+        "Goal clear ho to rukte nahi",
+        "Kam dikhava, zyada kaam"
+      ],
+      "predictions": [
+        "Lambe plan mein progress dikh sakti hai",
+        "Senior ka support mil sakta hai"
+      ],
+      "watchouts": [
+        "Kaam ke chakkar mein break bhoolna",
+        "Madad maangna kamzori nahi"
+      ],
+      "funLine": "Chutti pe bhi plan bana rahe ho."
+    },
+    "female": {
+      "traits": [
+        "Disciplined aur practical",
+        "Dheere-dheere bada bana leti ho",
+        "Log aap pe depend karte hain"
+      ],
+      "predictions": [
+        "Koshish ka result saamne aa sakta hai",
+        "Nayi zimmedari mil sakti hai"
+      ],
+      "watchouts": [
+        "Khud ko credit dena mat bhoolo",
+        "Har weekend productive hona zaroori nahi"
+      ],
+      "funLine": "CEO of 'ho jayega'."
+    },
+    "about": "Makara wale mehnati, sabr wale aur lambi soch rakhne wale maane jaate hain. Turant tareef se zyada inko thos nateeja chahiye. Jahan zimmedari aur growth ho, wahan tik kar kaam karte hain. Dosti mein kam dikhava, par zaroorat par haazir. Stress mein aur zyada kaam mein doob jaate hain. Seekhne wali baat: aaram bhi plan ka hissa hai."
+  },
+  "kumbha": {
+    "name": "Kumbha",
+    "nameEn": "Aquarius",
+    "sunDates": [
+      "02-13",
+      "03-13"
+    ],
+    "general": "Alag soch wali vibe.",
+    "male": {
+      "traits": [
+        "Unique ideas aate hain",
+        "Tech aur naye tareeke pasand",
+        "Dosti mein barabari chahte ho"
+      ],
+      "predictions": [
+        "Ek experiment achha chal sakta hai",
+        "Community se mauka mil sakta hai"
+      ],
+      "watchouts": [
+        "Door-door rehne se log galat samajh sakte hain",
+        "Idea ko execute bhi karo"
+      ],
+      "funLine": "Normal? Wo kya hota hai."
+    },
+    "female": {
+      "traits": [
+        "Independent aur original",
+        "Logon ke liye kuch karne ka mann",
+        "Trend follow kam, set zyada"
+      ],
+      "predictions": [
+        "Koi creative idea click ho sakta hai",
+        "Naye circle se judna ho sakta hai"
+      ],
+      "watchouts": [
+        "Feelings ko logic se mat dabao",
+        "Reply karna yaad rakho"
+      ],
+      "funLine": "Apni hi playlist, apna hi planet."
+    },
+    "about": "Kumbha wale apni alag soch aur azaadi ke liye jaane jaate hain. Purane tareeke par sawaal uthana aur naya hal dhoondhna inko achha lagta hai. Tech, research ya samaj se jude kaam mein ruchi ho sakti hai. Dost bahut hote hain, par apna space bhi chahiye. Stress mein door ho jaate hain. Seekhne wali baat: ideas ke saath ehsaas bhi share karo."
+  },
+  "meena": {
+    "name": "Meena",
+    "nameEn": "Pisces",
+    "sunDates": [
+      "03-14",
+      "04-13"
+    ],
+    "general": "Sapne aur softness.",
+    "male": {
+      "traits": [
+        "Imagination strong",
+        "Doosron ka dard samajhte ho",
+        "Art ya music se recharge"
+      ],
+      "predictions": [
+        "Creative kaam mein flow aa sakta hai",
+        "Kisi ki madad se achha lag sakta hai"
+      ],
+      "watchouts": [
+        "Khayalon mein deadline kho sakti hai",
+        "Har kisi pe turant bharosa nahi"
+      ],
+      "funLine": "Body yahan, mann kahin aur."
+    },
+    "female": {
+      "traits": [
+        "Kind aur intuitive",
+        "Kahani banana aata hai",
+        "Mahaul jaldi mehsoos karti ho"
+      ],
+      "predictions": [
+        "Koi pasand ka project shuru ho sakta hai",
+        "Achhi baat-cheet mil sakti hai"
+      ],
+      "watchouts": [
+        "Boundaries dheeli na ho",
+        "Plan ko paper pe utaaro"
+      ],
+      "funLine": "Daydream mode: premium."
+    },
+    "about": "Meena wale kalpanasheel aur dayalu mizaaj ke maane jaate hain. Mahaul aur dusron ke mood ko jaldi pakad lete hain. Kala, kahani ya madad wale kaam mein mann lag sakta hai. Dosti mein narm aur samajhne wale hote hain. Stress mein sapno ki duniya mein chale jaate hain. Seekhne wali baat: ek chhota sa routine sapno ko zameen deta hai."
+  }
+}
