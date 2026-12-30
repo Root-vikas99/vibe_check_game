@@ -1,11 +1,59 @@
+@layer ui-sdk;
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap");
 @import "tailwindcss";
-body { min-height: 100vh; color: #ece8e4; font-family: Manrope, system-ui, sans-serif; color-scheme: dark;
-  background: radial-gradient(ellipse 80% 45% at 50% 0%, rgb(249 115 22 / .14), transparent 70%), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97'%3E%3Cpath d='M28 0v16L0 32v33l28 16v16M0 0m28 16 28 16v33L28 81' fill='none' stroke='%23fff' stroke-opacity='.05'/%3E%3C/svg%3E"), #0a0a0a; }
-h1, h2 { color: #fff; font-weight: 800; letter-spacing: -.02em; }
-.highlight { color: #f3e3c3; }
-.card { border: 1px solid rgb(255 255 255 / .09); border-radius: 1rem; background: #100f0e; padding: 1rem; }
-.btn { width: 100%; padding: .8rem; font-weight: 800; background: #fff; color: #0a0a0a; border-radius: 1.25rem .35rem 1.25rem .35rem; }
-.btn:disabled { opacity: .35; }
-.field { margin-top: .25rem; display: block; width: 100%; border: 1px solid rgb(255 255 255 / .12); border-radius: .6rem; background: #100f0e; padding: .55rem; }
-input[type=range], input[type=radio], input[type=checkbox] { accent-color: #fff; }
+
+body {
+  min-height: 100vh;
+  color: #ece8e4;
+  font-family: Manrope, system-ui, sans-serif;
+  color-scheme: dark;
+  background:
+    radial-gradient(ellipse 80% 45% at 50% 0%, rgb(249 115 22 / 0.14), transparent 70%),
+    #0a0a0a;
+}
+
+h1, h2 {
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.highlight {
+  color: #f3e3c3;
+}
+
+.card {
+  border: 1px solid rgb(255 255 255 / 0.09);
+  border-radius: 1rem;
+  background: #100f0e;
+  padding: 1rem;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.8rem;
+  font-weight: 800;
+  background: #fff;
+  color: #0a0a0a;
+  border-radius: 1.25rem 0.35rem 1.25rem 0.35rem;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.35;
+}
+
+.field {
+  margin-top: 0.25rem;
+  display: block;
+  width: 100%;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  border-radius: 0.6rem;
+  background: #100f0e;
+  padding: 0.55rem;
+  color: #fff;
+}
+
+input[type="range"], input[type="radio"], input[type="checkbox"] {
+  accent-color: #fff;
+}
