@@ -2,505 +2,217 @@
   "mesha": {
     "name": "Mesha",
     "nameEn": "Aries",
-    "sunDates": [
-      "04-14",
-      "05-14"
-    ],
+    "sunDates": ["04-14", "05-14"],
     "general": "Seedha action wali energy.",
     "male": {
-      "traits": [
-        "Jaldi decision lene ka style, sochne se zyada karna pasand",
-        "Competition mein maza aata hai, haar chubhti hai",
-        "Energy high, patience thoda kam"
-      ],
-      "predictions": [
-        "Naya kaam shuru karne ka mauka ban sakta hai",
-        "Dosto ke beech lead karne ka moment aa sakta hai"
-      ],
-      "watchouts": [
-        "Jaldbaazi mein detail chhoot sakti hai",
-        "Behas ko jeet-haar mat banao"
-      ],
-      "funLine": "Pehle start, plan raaste mein."
+      "nature": "You carry a naturally forward-charging energy. Decisions tend to arrive quickly for you, and hesitation rarely fits your rhythm. You take pride in leading from the front, though you carry a quiet appreciation for the people who stand beside you.",
+      "character": "Your character is built on momentum. You rarely sit still when something needs doing, and you would rather move first and adjust later than wait for perfect clarity. That instinct has earned you respect, though it occasionally costs you patience.",
+      "ahead": "The coming weeks may bring a fresh start — something small that re-energizes you. A conversation you have been avoiding could turn out easier than expected, and a new opportunity might arrive through someone you already trust.",
+      "nudges": "Pause before reacting. Some battles do not need to be won today. You will find more strength in stillness than you currently give yourself credit for."
     },
     "female": {
-      "traits": [
-        "Apni baat seedhe bolna pasand",
-        "Challenge mile to focus badh jata hai",
-        "Jo thaan liya, uspe tez chalti ho"
-      ],
-      "predictions": [
-        "Koi pending kaam raftaar pakad sakta hai",
-        "Aapki pehal notice ho sakti hai"
-      ],
-      "watchouts": [
-        "Sab kuch akele uthane se thakaan ho sakti hai",
-        "Gusse mein turant reply thoda rok lo"
-      ],
-      "funLine": "Aapki vibe: 'main kar lungi' — aur usually kar leti ho."
-    },
-    "about": "Mesha wale aksar pehle kadam uthate hain aur baad mein plan banate hain. Naya challenge inko josh deta hai, aur ek hi routine jaldi bore kar deta hai. Kaam ya padhai mein jahan competition ho, wahan inka best nikal sakta hai. Dosti mein seedhe aur khule hote hain. Stress mein jaldi chidh sakte hain, par gussa zyada der tikta nahi. Seekhne wali baat: thoda rukna bhi ek taakat hai."
+      "nature": "You move through life with a directness that others notice immediately. You prefer clear answers over polite ambiguity, and you tend to trust your own instincts before seeking outside approval.",
+      "character": "Independence defines much of who you are. You set high standards for yourself and rarely settle for half-measures once your mind is made up. Beneath the confidence, there is a quieter sensitivity that only a few people get to see.",
+      "ahead": "Something you have been working on quietly may finally find momentum. A conversation or meeting could open a door you had not been looking for, and it is worth saying yes to.",
+      "nudges": "Not everything needs to be carried alone. Letting someone help is not a weakness — it is a different kind of strength, and one worth practicing."
+    }
   },
   "vrishabha": {
     "name": "Vrishabha",
     "nameEn": "Taurus",
-    "sunDates": [
-      "05-15",
-      "06-14"
-    ],
+    "sunDates": ["05-15", "06-14"],
     "general": "Sukoon aur steadiness wali vibe.",
     "male": {
-      "traits": [
-        "Dheere par pakka kaam karte ho",
-        "Achha khana aur comfort dil ke kareeb",
-        "Bharosa nibhana aapki pehchaan"
-      ],
-      "predictions": [
-        "Mehnat ka chhota fal dikh sakta hai",
-        "Paison ka plan clear ho sakta hai"
-      ],
-      "watchouts": [
-        "Zid mein achha idea miss ho sakta hai",
-        "Comfort zone zyada lamba na ho"
-      ],
-      "funLine": "Snack ready ho to mood ready."
+      "nature": "You possess a calm and grounded presence that makes others feel secure around you. You value stability, quality, and the comfort of familiar routines. Rather than rushing into things, you prefer to take your time and build something lasting.",
+      "character": "Loyalty and reliability are at the core of your character. Once you commit to a person or a goal, you see it through with quiet determination. You have a strong stubborn streak, especially when your values are tested, but it is rooted in principle rather than ego.",
+      "ahead": "A steady effort from the past may begin to show tangible results soon. Financial or personal stability could improve, and a peaceful phase in your close relationships is likely.",
+      "nudges": "Change is not always a threat to your peace. Allow yourself to consider new approaches before deciding they will not work, and remember that comfort zones can slowly become cages."
     },
     "female": {
-      "traits": [
-        "Calm rehkar cheezein sambhalti ho",
-        "Quality pasand, jugaad kam",
-        "Apno ke liye hamesha available"
-      ],
-      "predictions": [
-        "Koi shauk naya rang le sakta hai",
-        "Saving ka idea kaam aa sakta hai"
-      ],
-      "watchouts": [
-        "Change ko turant mana mat karo",
-        "Har kisi ki zimmedari mat lo"
-      ],
-      "funLine": "Soft dil, strong boundaries — bas yaad rakhna."
-    },
-    "about": "Vrishabha walon ko sthirta aur sukoon pasand hota hai. Ye dheere chalte hain, par jo shuru kiya use nibhane ki koshish karte hain. Kaam mein bharosemand maane ja sakte hain. Dost kam par purane aur pakke rakhte hain. Achha khana, sangeet aur aaram inko recharge karta hai. Stress mein change se bachna chahte hain. Seekhne wali baat: har naya raasta risk nahi hota."
+      "nature": "You bring a sense of warmth and stability into any space you occupy. You have an eye for beauty and a deep appreciation for things that are well-made and meaningful. People often turn to you for calm, practical reassurance.",
+      "character": "You are deeply loyal and patient, with a quiet strength that others sometimes underestimate. You do not seek drama or constant excitement; instead, you value trust, consistency, and genuine connection. When pushed past your limit, however, your resolve becomes unshakable.",
+      "ahead": "A creative interest or personal comfort may take a pleasant new turn. An opportunity to strengthen a long-term bond could appear, along with a clearer sense of what you truly want to build next.",
+      "nudges": "Do not take on responsibilities that belong to others. Protecting your energy is just as important as caring for the people around you."
+    }
   },
   "mithuna": {
     "name": "Mithuna",
     "nameEn": "Gemini",
-    "sunDates": [
-      "06-15",
-      "07-15"
-    ],
+    "sunDates": ["06-15", "07-15"],
     "general": "Baatein aur ideas ka dabba.",
     "male": {
-      "traits": [
-        "Har topic pe kuch na kuch pata",
-        "Jaldi seekhte ho, jaldi bore bhi",
-        "Logon se connect karna aasaan"
-      ],
-      "predictions": [
-        "Ek nayi skill pakad mein aa sakti hai",
-        "Kisi baat-cheet se idea mil sakta hai"
-      ],
-      "watchouts": [
-        "Bahut saare tabs, kaam adhoora",
-        "Promise karne se pehle time dekh lo"
-      ],
-      "funLine": "Plan A se Plan J tak sab ready."
+      "nature": "You are driven by curiosity and a constant appetite for new ideas. Conversation comes naturally to you, and you have a gift for making complex things feel simple. Variety keeps you engaged, while repetition quickly dulls your spark.",
+      "character": "Your character is adaptable, quick-witted, and socially fluid. You can step into different situations and connect with vastly different people without much effort. The challenge is not in starting things, but in staying long enough to finish them.",
+      "ahead": "A new skill, project, or connection may capture your attention soon. A casual conversation could spark an idea with more potential than you initially realize, and a change of pace may refresh your focus.",
+      "nudges": "Close one loop before opening three new ones. Depth will often reward you more than breadth, and clarity comes when you slow your mind down just enough to listen."
     },
     "female": {
-      "traits": [
-        "Curious mind, sawaal khatam nahi hote",
-        "Mazedaar tareeke se samjhati ho",
-        "Ek saath kai cheezein sambhal leti ho"
-      ],
-      "predictions": [
-        "Naya dost ya group jud sakta hai",
-        "Likhne ya bolne ka mauka mil sakta hai"
-      ],
-      "watchouts": [
-        "Overthinking se decision atak sakta hai",
-        "Baat poori sunke jawab do"
-      ],
-      "funLine": "Group chat ki asli jaan."
-    },
-    "about": "Mithuna wale jigyasu aur baatooni mizaaj ke maane jaate hain. Naya topic milte hi ye usme kood padte hain aur dusron ko samjha bhi dete hain. Likhne, bolne ya networking wale kaam inko suit kar sakte hain. Dost har tarah ke hote hain. Stress mein dimaag ek saath dus taraf bhaagta hai. Seekhne wali baat: ek kaam khatam karke agla pakdo."
+      "nature": "You are observant, expressive, and mentally agile. You notice details others miss and enjoy weaving them into conversation or creative thought. Your mind rarely rests, which makes you engaging, though sometimes restless.",
+      "character": "You balance intellect with charm and can read the mood of a room effortlessly. You are curious about people and ideas, and you dislike being boxed into rigid expectations. Behind your lively exterior lies a thoughtful and sometimes overthinking mind.",
+      "ahead": "A new social or creative avenue may open up for you. Something you have been learning in the background could start to feel relevant, and a fresh perspective may arrive through someone unexpected.",
+      "nudges": "Not every question needs an immediate answer, and not every commitment needs to be made on the spot. Give yourself space to decide what actually deserves your attention."
+    }
   },
   "karka": {
     "name": "Karka",
     "nameEn": "Cancer",
-    "sunDates": [
-      "07-16",
-      "08-16"
-    ],
+    "sunDates": ["07-16", "08-16"],
     "general": "Dil se sochne wali vibe.",
     "male": {
-      "traits": [
-        "Apno ki fikar sabse pehle",
-        "Yaadein sambhal ke rakhte ho",
-        "Mood samajhne mein tez"
-      ],
-      "predictions": [
-        "Ghar se judi achhi khabar mil sakti hai",
-        "Purana dost yaad kar sakta hai"
-      ],
-      "watchouts": [
-        "Har baat dil pe mat lo",
-        "Chup rehne ke bajaye bata do"
-      ],
-      "funLine": "Bahar se cool, andar se full emotion."
+      "nature": "You are deeply intuitive and emotionally perceptive. You notice shifts in tone and atmosphere long before others do. Home, trust, and a small circle of close people matter more to you than loud validation.",
+      "character": "Your character is protective and quietly resilient. You remember details, promises, and past moments with surprising clarity. While you often appear composed on the outside, you process emotions deeply and need time alone to recharge.",
+      "ahead": "A matter related to home, family, or close friends may bring positive news. A past connection could resurface, and a creative or personal project may begin to feel emotionally rewarding.",
+      "nudges": "Speaking your needs out loud will save you more pain than keeping them hidden. You do not have to be the strong one all the time."
     },
     "female": {
-      "traits": [
-        "Care karna natural aata hai",
-        "Intuition aksar kaam karta hai",
-        "Cozy jagah aur apne log pasand"
-      ],
-      "predictions": [
-        "Kisi ko aapki support yaad reh sakti hai",
-        "Creative kaam mein mann lag sakta hai"
-      ],
-      "watchouts": [
-        "Doosron ke mood ko apna mat banao",
-        "Apne liye bhi time rakho"
-      ],
-      "funLine": "Sabki fikar, apni chai thandi."
-    },
-    "about": "Karka wale bhavnaon se gehrai se jude maane jaate hain. Apne logon ka khayal rakhna inke liye swabhavik hai, aur purani yaadein dil ke kareeb rehti hain. Jis kaam mein apnapan ho, wahan mann lagta hai. Dosti mein vafadar aur sunne wale hote hain. Stress mein chup ho kar apne andar chale jaate hain. Seekhne wali baat: apni zaroorat bhi bol kar batao."
+      "nature": "You possess a nurturing and gentle presence, yet there is a quiet steel beneath it. You feel deeply and care fiercely for the people you allow into your inner world. Comfort, safety, and emotional honesty guide many of your choices.",
+      "character": "You are loyal, empathetic, and highly intuitive. You often know what someone needs before they say it, though this makes it easy to absorb their moods as your own. Your memory for emotional moments is strong, both a gift and a burden.",
+      "ahead": "An emotional clarity may arrive around a relationship or personal goal. A small creative step could bring unexpected comfort, and someone from your past may offer a meaningful reminder of your worth.",
+      "nudges": "Protect your inner peace as carefully as you protect others. Boundaries are not walls — they are how you keep your kindness sustainable."
+    }
   },
   "simha": {
     "name": "Simha",
     "nameEn": "Leo",
-    "sunDates": [
-      "08-17",
-      "09-16"
-    ],
+    "sunDates": ["08-17", "09-16"],
     "general": "Confidence aur warmth.",
     "male": {
-      "traits": [
-        "Lead karna achha lagta hai",
-        "Dil bada, share karne mein aage",
-        "Tareef se energy double"
-      ],
-      "predictions": [
-        "Stage ya spotlight ka mauka aa sakta hai",
-        "Team aap pe bharosa dikha sakti hai"
-      ],
-      "watchouts": [
-        "Ego beech mein aa sakta hai",
-        "Sunna bhi leadership hai"
-      ],
-      "funLine": "Entry ho to background music bajna chahiye."
+      "nature": "You carry a natural warmth and presence that tends to draw people in. You have a strong sense of pride in what you do, and you enjoy taking responsibility when others look to you for direction. Generosity comes easily to you.",
+      "character": "Your character is bold, loyal, and expressive. You want your efforts to be seen and appreciated, and when recognition is genuine, it fuels your best work. At your core, you are protective of the people you care about and dislike pettiness.",
+      "ahead": "A moment of recognition or leadership may be on the horizon. A creative idea could receive the attention it deserves, and your confidence may inspire someone around you to step up as well.",
+      "nudges": "Not every room needs to be led by you, and feedback is not an attack on your worth. Listening carefully will make your leadership even stronger."
     },
     "female": {
-      "traits": [
-        "Presence door se dikhti hai",
-        "Apno ke liye khul ke khadi hoti ho",
-        "Creative flair strong"
-      ],
-      "predictions": [
-        "Aapke idea ko tareef mil sakti hai",
-        "Naya role mil sakta hai"
-      ],
-      "watchouts": [
-        "Har jagah perfect dikhna zaroori nahi",
-        "Feedback ko attack mat samjho"
-      ],
-      "funLine": "Queen energy, bas alarm se dushmani."
-    },
-    "about": "Simha walon mein atmavishwas aur garmahat jhalakti hai. Zimmedari aur pehchaan milne par ye khil uthte hain. Team ko saath lekar chalna aur kisi ka hausla badhana inko aata hai. Dosto par khul kar kharch aur samay dete hain. Nazarandaaz hone par mann dukh sakta hai. Seekhne wali baat: tareef na mile tab bhi aapka kaam keemti hai."
+      "nature": "You have an unmistakable presence and a generous heart. You express yourself openly and bring energy into whatever space you enter. You value dignity, creativity, and being true to your own standards.",
+      "character": "You are confident, warm, and fiercely loyal. You set high expectations for yourself and often achieve more than people anticipate. Beneath the poise, you have a deep need to be valued for who you are, not just for what you accomplish.",
+      "ahead": "A creative or social opportunity may put you in the spotlight soon. Someone may seek your guidance, and a personal project could gain momentum if you share it with the right audience.",
+      "nudges": "You do not need to be impressive every single day to be worthy of love and respect. Allowing yourself to be ordinary in small moments will feel freeing."
+    }
   },
   "kanya": {
     "name": "Kanya",
     "nameEn": "Virgo",
-    "sunDates": [
-      "09-17",
-      "10-16"
-    ],
+    "sunDates": ["09-17", "10-16"],
     "general": "Detail wali nazar.",
     "male": {
-      "traits": [
-        "Galti jaldi pakad lete ho",
-        "Planning se chain milta hai",
-        "Practical salah dete ho"
-      ],
-      "predictions": [
-        "Atka kaam suljh sakta hai",
-        "Routine set karne ka achha time ho sakta hai"
-      ],
-      "watchouts": [
-        "Perfect ke chakkar mein late ho sakta hai",
-        "Khud pe zyada sakht mat bano"
-      ],
-      "funLine": "To-do list ki bhi to-do list."
+      "nature": "You notice the small details that usually go unnoticed. You approach life with a practical and analytical mindset, preferring clarity over chaos. Order and purpose help you feel calm and in control.",
+      "character": "Your character is dependable, thoughtful, and quietly disciplined. You show care through action rather than grand words, often helping without being asked. At times, your high standards turn inward and make you overly critical of yourself.",
+      "ahead": "A problem that has been lingering may finally resolve through your patience. A routine adjustment could improve your energy, and your careful work may earn quiet but meaningful appreciation.",
+      "nudges": "Progress matters more than perfection. Allow yourself to finish something at eighty percent rather than getting stuck waiting for one hundred."
     },
     "female": {
-      "traits": [
-        "Organised aur observant",
-        "Chhoti cheezon mein pyaar dikhati ho",
-        "Kaam saaf-suthra pasand"
-      ],
-      "predictions": [
-        "Aapki mehnat notice ho sakti hai",
-        "Koi system banane ka idea aa sakta hai"
-      ],
-      "watchouts": [
-        "Sab control karna mushkil hai",
-        "Choti baat ko bada na hone do"
-      ],
-      "funLine": "Highlighter aapka superpower."
-    },
-    "about": "Kanya wale baareeki se dekhne wale aur practical maane jaate hain. Bikhri cheez ko system mein laana inko sukoon deta hai. Analysis, editing ya planning wale kaam inko pasand aa sakte hain. Dosti mein kaam ki salah aur chupchaap madad dete hain. Stress mein chhoti baat ko baar baar sochte hain. Seekhne wali baat: achha bhi kaafi hota hai, har cheez perfect nahi chahiye."
+      "nature": "You are observant, thoughtful, and quietly discerning. You pick up on subtle details in people and situations, and you prefer meaningful effort over careless noise. You feel most at ease when things around you feel organized and clear.",
+      "character": "You are caring and practical, often expressing affection through small acts of help. You hold yourself to high standards and can be hard on yourself when things do not align. Your patience and precision make you someone others quietly depend on.",
+      "ahead": "A personal skill or routine may begin to pay off in ways you did not expect. An opportunity to organize or improve something important could appear, and your advice may be more valued than you realize.",
+      "nudges": "Leave room for imperfection without calling it failure. Rest and play are not distractions from your goals — they are part of how you sustain them."
+    }
   },
   "tula": {
     "name": "Tula",
     "nameEn": "Libra",
-    "sunDates": [
-      "10-17",
-      "11-15"
-    ],
+    "sunDates": ["10-17", "11-15"],
     "general": "Balance aur charm.",
     "male": {
-      "traits": [
-        "Dono side sunke raay dete ho",
-        "Acchi company pasand",
-        "Style sense theek-thaak sharp"
-      ],
-      "predictions": [
-        "Koi partnership faydemand ho sakti hai",
-        "Jhagda suljhane ka mauka aa sakta hai"
-      ],
-      "watchouts": [
-        "Decision taalte reh sakte ho",
-        "Sabko khush karna zaroori nahi"
-      ],
-      "funLine": "Menu dekhne mein aadha ghanta."
+      "nature": "You have a calm, diplomatic nature and an instinct for fairness. You naturally look at multiple sides of a situation before forming a judgment. Harmony in your surroundings matters deeply to your sense of well-being.",
+      "character": "You are charming, considerate, and socially graceful. People feel comfortable around you because you make an effort to understand them. Your challenge lies in decision-making — you often weigh options so carefully that you delay choosing.",
+      "ahead": "A partnership or collaboration may bring a positive shift. An old disagreement could finally settle, and a creative or aesthetic pursuit may gain clearer direction.",
+      "nudges": "Choosing for yourself is not selfish. You do not need everyone to agree with your decisions in order for them to be right for you."
     },
     "female": {
-      "traits": [
-        "Mahaul halka kar deti ho",
-        "Fairness aapke liye important",
-        "Sundar cheezein turant pakadti ho"
-      ],
-      "predictions": [
-        "Naya collaboration ban sakta hai",
-        "Social plan mazedaar ho sakta hai"
-      ],
-      "watchouts": [
-        "Apni raay dabaana band karo",
-        "'Na' bolna bhi theek hai"
-      ],
-      "funLine": "Peace chahiye, par pehle aesthetic."
-    },
-    "about": "Tula wale santulan aur achhe rishton ko ahmiyat dete hain. Kisi bhi behas mein dono pehlu dekhna inki aadat hoti hai. Design, baatcheet aur team wale kaam mein mann lag sakta hai. Mil jul kar rehna pasand hai, isliye takraav se bachte hain. Stress mein faisla taalte hain. Seekhne wali baat: apni pasand saaf kehna bhi fairness hai."
+      "nature": "You bring grace and balance into your interactions. You appreciate beauty, thoughtful design, and conversations that have depth without harshness. You are sensitive to tension and often try to smooth things over before they escalate.",
+      "character": "You are fair-minded, affectionate, and perceptive. You value reciprocity and mutual respect in relationships. While you are often seen as easy-going, you do have strong inner standards that you rarely compromise once pushed.",
+      "ahead": "A social connection or creative plan may bring unexpected joy. Someone may offer support you were hesitant to ask for, and a personal choice may become clearer with time.",
+      "nudges": "Saying no early is kinder than saying yes and resenting it later. Trust your own preference before checking what everyone else thinks."
+    }
   },
   "vrishchika": {
     "name": "Vrishchika",
     "nameEn": "Scorpio",
-    "sunDates": [
-      "11-16",
-      "12-15"
-    ],
+    "sunDates": ["11-16", "12-15"],
     "general": "Gehri aur focused vibe.",
     "male": {
-      "traits": [
-        "Jo pakda, gehrai tak jaate ho",
-        "Raaz sambhalna aata hai",
-        "Loyalty strong"
-      ],
-      "predictions": [
-        "Kisi research ya project mein breakthrough ho sakta hai",
-        "Chhupa hua mauka dikh sakta hai"
-      ],
-      "watchouts": [
-        "Shak zyada ho to seedha pooch lo",
-        "Purani baat pakad ke mat baitho"
-      ],
-      "funLine": "Kam bolte, sab notice karte."
+      "nature": "You are intense, private, and deeply perceptive. You prefer to understand the real reason behind things rather than accept surface-level answers. Calm on the outside, you carry a powerful focus underneath.",
+      "character": "Your character is marked by loyalty and determination. You do not trust easily, but once you do, you give a rare kind of devotion. You are good at keeping secrets and holding steady under pressure, though you may struggle to let go of past hurts.",
+      "ahead": "A hidden opportunity or deeper insight may emerge soon. A project that requires focus and research could yield a breakthrough, and an honest conversation may clear an old weight.",
+      "nudges": "Not everything needs to be uncovered all at once. Allowing a little trust to be given gradually will bring more peace than watching for every possible flaw."
     },
     "female": {
-      "traits": [
-        "Intense focus, strong willpower",
-        "Logon ko jaldi padh leti ho",
-        "Jo pasand, poore dil se"
-      ],
-      "predictions": [
-        "Naya shuruaat jaisa feel aa sakta hai",
-        "Aapki pakki raay kaam aa sakti hai"
-      ],
-      "watchouts": [
-        "Sab kuch andar rakhna bhaari ho sakta hai",
-        "Trust thoda-thoda, par do"
-      ],
-      "funLine": "Mysterious by default."
-    },
-    "about": "Vrishchika wale gehre, focused aur iraade ke pakke maane jaate hain. Upar upar ki baaton se zyada asli wajah jaanna chahte hain. Research ya problem solving jaise kaam inko kheench sakte hain. Dost chunte dheere hain, par nibhate poore dil se hain. Stress mein sab andar rakh lete hain. Seekhne wali baat: bharosemand insaan se baat baantna theek hai."
+      "nature": "You have a quiet intensity and a strong inner compass. You read people quickly and rarely miss what is left unsaid. Depth, honesty, and emotional truth matter far more to you than small talk.",
+      "character": "You are fiercely loyal and quietly powerful. When you care about something, you give it your full focus and expect sincerity in return. You protect your inner world carefully, which can sometimes look like distance to people who do not know you well.",
+      "ahead": "A personal transformation or realization may be approaching. Something you have been quietly working on could gain strength, and a meaningful connection may deepen.",
+      "nudges": "Sharing a burden with someone trustworthy will not make you weak. Letting go of old tension is not the same as forgetting what it taught you."
+    }
   },
   "dhanu": {
     "name": "Dhanu",
     "nameEn": "Sagittarius",
-    "sunDates": [
-      "12-16",
-      "01-13"
-    ],
+    "sunDates": ["12-16", "01-13"],
     "general": "Khuli soch, ghoomne wali vibe.",
     "male": {
-      "traits": [
-        "Naye jagah aur ideas pasand",
-        "Optimism contagious hai",
-        "Seedhi baat karte ho"
-      ],
-      "predictions": [
-        "Safar ya course ka plan ban sakta hai",
-        "Koi mentor jaisa insaan mil sakta hai"
-      ],
-      "watchouts": [
-        "Bolne se pehle filter lagao",
-        "Zyada commitments mat lo"
-      ],
-      "funLine": "Bag packed, budget baad mein."
+      "nature": "You are open-minded, restless, and drawn to exploration of every kind. You enjoy big ideas, new places, and the freedom to follow your curiosity. Optimism comes naturally to you, even when circumstances are uncertain.",
+      "character": "Your character is honest, enthusiastic, and independent. You say what you mean and dislike hidden agendas. You inspire others with your vision, though you can sometimes overlook small practical details along the way.",
+      "ahead": "A journey, learning opportunity, or new connection may broaden your perspective soon. A project you have been thinking about could gain momentum, and an unexpected conversation may spark an important insight.",
+      "nudges": "Freedom feels best when it is paired with follow-through. Choose a few commitments carefully and give them the time they deserve."
     },
     "female": {
-      "traits": [
-        "Freedom aur learning pasand",
-        "Hasi se mahaul badal deti ho",
-        "Bade sapne dekhti ho"
-      ],
-      "predictions": [
-        "Naya experience mil sakta hai",
-        "Padhai mein interest jag sakta hai"
-      ],
-      "watchouts": [
-        "Routine se bhaagna mehenga pad sakta hai",
-        "Promise likh ke rakho"
-      ],
-      "funLine": "'Chalo chalte hain' aapka tagline."
-    },
-    "about": "Dhanu wale khule vichaar aur aashawadi mizaaj ke maane jaate hain. Naye sheher, nayi soch aur bade sawaal inko utsahit karte hain. Padhane, ghoomne ya seekhne wale kaam pasand aa sakte hain. Dosti mein hasmukh aur saaf bolne wale hote hain. Bandhan zyada ho to bechain ho jaate hain. Seekhne wali baat: bade sapne ko chhote steps chahiye."
+      "nature": "You carry a lively and adventurous spirit. You are drawn to growth, fresh experiences, and ideas that challenge the usual way of thinking. You need room to breathe and dislike feeling boxed in by routine.",
+      "character": "You are candid, warm, and philosophical in your own way. You bring humor and perspective into difficult moments, and people often feel lighter around you. You value truthfulness, even when it is blunt, though you are learning the art of softer delivery.",
+      "ahead": "A new experience or creative pursuit may open up soon. Something you have been curious about could turn into a real interest, and a meaningful conversation may shift how you see a situation.",
+      "nudges": "Inspiration fades without structure. Give your biggest ideas a simple next step before moving on to the next exciting thing."
+    }
   },
   "makara": {
     "name": "Makara",
     "nameEn": "Capricorn",
-    "sunDates": [
-      "01-14",
-      "02-12"
-    ],
+    "sunDates": ["01-14", "02-12"],
     "general": "Mehnat aur long game.",
     "male": {
-      "traits": [
-        "Zimmedari lene se nahi darte",
-        "Goal clear ho to rukte nahi",
-        "Kam dikhava, zyada kaam"
-      ],
-      "predictions": [
-        "Lambe plan mein progress dikh sakti hai",
-        "Senior ka support mil sakta hai"
-      ],
-      "watchouts": [
-        "Kaam ke chakkar mein break bhoolna",
-        "Madad maangna kamzori nahi"
-      ],
-      "funLine": "Chutti pe bhi plan bana rahe ho."
+      "nature": "You are disciplined, realistic, and quietly ambitious. You prefer steady progress over quick wins, and you take your responsibilities seriously. Others often see you as dependable, even when you feel the weight of expectations privately.",
+      "character": "Your character is built on endurance and self-reliance. You plan carefully, work consistently, and rarely complain about the effort required. Beneath your composed exterior, you have a dry sense of humor and a deep care for the people who earn your trust.",
+      "ahead": "A long-term effort may start showing visible progress. A mentor, senior figure, or opportunity could help you move forward, and a financial or professional matter may stabilise.",
+      "nudges": "Rest is part of the plan, not a break from it. Letting people support you does not reduce your capability — it makes your journey more sustainable."
     },
     "female": {
-      "traits": [
-        "Disciplined aur practical",
-        "Dheere-dheere bada bana leti ho",
-        "Log aap pe depend karte hain"
-      ],
-      "predictions": [
-        "Koshish ka result saamne aa sakta hai",
-        "Nayi zimmedari mil sakti hai"
-      ],
-      "watchouts": [
-        "Khud ko credit dena mat bhoolo",
-        "Har weekend productive hona zaroori nahi"
-      ],
-      "funLine": "CEO of 'ho jayega'."
-    },
-    "about": "Makara wale mehnati, sabr wale aur lambi soch rakhne wale maane jaate hain. Turant tareef se zyada inko thos nateeja chahiye. Jahan zimmedari aur growth ho, wahan tik kar kaam karte hain. Dosti mein kam dikhava, par zaroorat par haazir. Stress mein aur zyada kaam mein doob jaate hain. Seekhne wali baat: aaram bhi plan ka hissa hai."
+      "nature": "You are practical, composed, and quietly determined. You set clear standards for yourself and prefer actions that lead to real results. People often admire your self-sufficiency, though you rarely ask for help even when you need it.",
+      "character": "You are responsible, patient, and steady under pressure. You think long-term and do not get easily distracted by temporary trends. While you may appear reserved at first, those close to you know how loyal and warm you can be.",
+      "ahead": "A responsibility or opportunity may arrive that reflects your hard work. A personal goal could move into a stronger phase, and someone may recognise your effort more openly than before.",
+      "nudges": "Give yourself permission to enjoy progress before chasing the next milestone. You are allowed to slow down without losing momentum."
+    }
   },
   "kumbha": {
     "name": "Kumbha",
     "nameEn": "Aquarius",
-    "sunDates": [
-      "02-13",
-      "03-13"
-    ],
+    "sunDates": ["02-13", "03-13"],
     "general": "Alag soch wali vibe.",
     "male": {
-      "traits": [
-        "Unique ideas aate hain",
-        "Tech aur naye tareeke pasand",
-        "Dosti mein barabari chahte ho"
-      ],
-      "predictions": [
-        "Ek experiment achha chal sakta hai",
-        "Community se mauka mil sakta hai"
-      ],
-      "watchouts": [
-        "Door-door rehne se log galat samajh sakte hain",
-        "Idea ko execute bhi karo"
-      ],
-      "funLine": "Normal? Wo kya hota hai."
+      "nature": "You are original, independent, and often ahead of your time in the way you think. You value freedom and fairness, and you dislike blind conformity. You can be friendly with everyone while keeping a part of yourself private.",
+      "character": "Your character is inventive and principled. You care about ideas and communities larger than yourself, and you prefer logical reasoning over emotional drama. At times, your detachment can make you seem distant to those who want closeness.",
+      "ahead": "A creative idea or group effort may bring an interesting opportunity. Something you have been experimenting with could gain traction, and a new connection may introduce a fresh perspective.",
+      "nudges": "Logic is useful, but not every feeling needs to be solved. Sharing a little more of your inner world will strengthen the connections you value."
     },
     "female": {
-      "traits": [
-        "Independent aur original",
-        "Logon ke liye kuch karne ka mann",
-        "Trend follow kam, set zyada"
-      ],
-      "predictions": [
-        "Koi creative idea click ho sakta hai",
-        "Naye circle se judna ho sakta hai"
-      ],
-      "watchouts": [
-        "Feelings ko logic se mat dabao",
-        "Reply karna yaad rakho"
-      ],
-      "funLine": "Apni hi playlist, apna hi planet."
-    },
-    "about": "Kumbha wale apni alag soch aur azaadi ke liye jaane jaate hain. Purane tareeke par sawaal uthana aur naya hal dhoondhna inko achha lagta hai. Tech, research ya samaj se jude kaam mein ruchi ho sakti hai. Dost bahut hote hain, par apna space bhi chahiye. Stress mein door ho jaate hain. Seekhne wali baat: ideas ke saath ehsaas bhi share karo."
+      "nature": "You are independent, imaginative, and refreshingly different. You question norms and prefer to form your own opinions rather than follow the crowd. You care about fairness and often think about how things could be better for everyone.",
+      "character": "You are thoughtful, unconventional, and quietly warm. You can be social and friendly while still needing plenty of personal space. You value authenticity in people and quickly sense when someone is being insincere.",
+      "ahead": "A creative pursuit or collaboration may open up a new path. An idea you have been holding onto could find the right audience, and a conversation with a like-minded person may energise you.",
+      "nudges": "Do not hide your emotions behind analysis. Letting people see the real you is not a loss of independence — it is a different form of freedom."
+    }
   },
   "meena": {
     "name": "Meena",
     "nameEn": "Pisces",
-    "sunDates": [
-      "03-14",
-      "04-13"
-    ],
+    "sunDates": ["03-14", "04-13"],
     "general": "Sapne aur softness.",
     "male": {
-      "traits": [
-        "Imagination strong",
-        "Doosron ka dard samajhte ho",
-        "Art ya music se recharge"
-      ],
-      "predictions": [
-        "Creative kaam mein flow aa sakta hai",
-        "Kisi ki madad se achha lag sakta hai"
-      ],
-      "watchouts": [
-        "Khayalon mein deadline kho sakti hai",
-        "Har kisi pe turant bharosa nahi"
-      ],
-      "funLine": "Body yahan, mann kahin aur."
+      "nature": "You are imaginative, empathetic, and deeply sensitive to the emotional currents around you. You often understand people on a level they cannot articulate themselves. Art, music, or quiet reflection helps you recharge and make sense of the world.",
+      "character": "Your character is gentle, intuitive, and quietly resilient. You absorb the moods of those around you, which makes you compassionate but sometimes emotionally tired. You prefer peace over confrontation, though you can be surprisingly firm when your values are crossed.",
+      "ahead": "A creative idea or emotional clarity may arrive soon. A conversation may help you release something you have been carrying, and an artistic or healing pursuit could bring unexpected satisfaction.",
+      "nudges": "Not every feeling you sense belongs to you. Give yourself permission to step back, set gentle boundaries, and turn your kindness inward too."
     },
     "female": {
-      "traits": [
-        "Kind aur intuitive",
-        "Kahani banana aata hai",
-        "Mahaul jaldi mehsoos karti ho"
-      ],
-      "predictions": [
-        "Koi pasand ka project shuru ho sakta hai",
-        "Achhi baat-cheet mil sakti hai"
-      ],
-      "watchouts": [
-        "Boundaries dheeli na ho",
-        "Plan ko paper pe utaaro"
-      ],
-      "funLine": "Daydream mode: premium."
-    },
-    "about": "Meena wale kalpanasheel aur dayalu mizaaj ke maane jaate hain. Mahaul aur dusron ke mood ko jaldi pakad lete hain. Kala, kahani ya madad wale kaam mein mann lag sakta hai. Dosti mein narm aur samajhne wale hote hain. Stress mein sapno ki duniya mein chale jaate hain. Seekhne wali baat: ek chhota sa routine sapno ko zameen deta hai."
+      "nature": "You have a soft, dreamy, and deeply intuitive nature. You notice beauty and emotion in places others overlook, and you often process life through imagination and feeling. People feel safe around you because you listen without judgment.",
+      "character": "You are compassionate, creative, and quietly strong. You care deeply for the people you love and can sense when something is wrong before it is spoken. While you may seem delicate, your resilience shows most clearly when you are protecting someone else.",
+      "ahead": "A creative or meaningful personal project may take shape soon. An old emotional knot could loosen, and a supportive connection may bring a sense of calm and direction.",
+      "nudges": "Dreams need small anchors. A simple routine and honest boundaries will protect your energy and help your imagination thrive without draining you."
+    }
   }
 }
